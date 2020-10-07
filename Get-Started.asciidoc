@@ -2,15 +2,15 @@ Para realizar a requisição é necessário instancia a classe ibgeClient e util
 
 **Use the namespace:** IBGE.Helper
 
+## **API de Localidades**
+A API permite acesso às divisões político-administrativas do Brasil.
 Ex:
 
 [source,C#]
 ----
-var ibgeClient = new ibgeClient();
+var ibgeClient = new ibgeLocalidadeClient();
 ----
 
-## **API de Localidades**
-A API permite acesso às divisões político-administrativas do Brasil.
 
 ### **Municípios**
 #### **Municípios**
@@ -19,7 +19,7 @@ Retorna a lista de todos os municípios cadastrados.
 Ex:
 [source,C#]
 ----
-var ibgeClient = new ibgeClient();
+var ibgeClient = new ibgeLocalidadeClient();
 var municipios = await ibgeClient.GetMunicipiosAsync();
 ----
 
@@ -38,7 +38,7 @@ Retorna a lista de todos os municípios utilizando um ou mais identificadores da
 Ex:
 [source,C#]
 ----
-var ibgeClient = new ibgeClient();
+var ibgeClient = new ibgeLocalidadeClient();
 var municipios = await ibgeClient.GetMunicipiosByUfAsync(new List<int> { 33 });
 ----
 
@@ -48,7 +48,7 @@ Retorna a lista de todos os municípios utilizando um ou mais identificadores da
 Ex:
 [source,C#]
 ----
-var ibgeClient = new ibgeClient();
+var ibgeClient = new ibgeLocalidadeClient();
 var municipios = await ibgeClient.GetMunicipiosByMesorregiaoAsync(new List<int> { 3301 });
 ----
 
@@ -58,7 +58,7 @@ Retorna a lista de todos os municípios utilizando um ou mais identificadores da
 Ex:
 [source,C#]
 ----
-var ibgeClient = new ibgeClient();
+var ibgeClient = new ibgeLocalidadeClient();
 var municipios = await ibgeClient.GetMunicipiosByMicrorregiaoAsync(new List<int> { 33001 });
 ----
 
@@ -68,6 +68,6 @@ Retorna a lista de todos os municípios utilizando um ou mais identificadores da
 Ex:
 [source,C#]
 ----
-var ibgeClient = new ibgeClient();
+var ibgeClient = new ibgeLocalidadeClient();
 var municipios = await ibgeClient.GetMunicipiosByRegionAsync(new List<int> { 3 });
 ----
